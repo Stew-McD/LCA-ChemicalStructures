@@ -1,6 +1,8 @@
 # LCA-ChemicalStructures
 Making chemical structures and open chemical data more accessible for LCA practitioners
 
+[GALLERY LINK](gallery-ecoinvent-chemical-structures.html)
+
 ## Why, what, how?
 When building LCA inventories of chemical processes, it is sometimes necessary to use proxy chemicals to represent inputs and outputs that cannot be found in the database. When this is the case, it is important to ensure that the proxy chemicals are as similar as possible to the real chemicals that they are replacing.
 

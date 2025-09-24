@@ -1,0 +1,4 @@
+brightway25
+pypardiso
+rdkit
+cirpy

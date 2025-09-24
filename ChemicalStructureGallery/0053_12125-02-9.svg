@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='600px' height='400px' viewBox='0 0 600 400'>
+<!-- END OF HEADER -->
+<rect style='opacity:1.0;fill:#FFFFFF;stroke:none' width='600.0' height='400.0' x='0.0' y='0.0'> </rect>
+<path class='atom-0' d='M 172.2 179.3
+L 181.5 194.3
+Q 182.4 195.8, 183.9 198.4
+Q 185.3 201.1, 185.4 201.3
+L 185.4 179.3
+L 189.2 179.3
+L 189.2 207.6
+L 185.3 207.6
+L 175.3 191.2
+Q 174.2 189.3, 172.9 187.1
+Q 171.7 184.9, 171.4 184.2
+L 171.4 207.6
+L 167.7 207.6
+L 167.7 179.3
+L 172.2 179.3
+' fill='#0000FF'/>
+<path class='atom-0' d='M 194.6 179.3
+L 198.4 179.3
+L 198.4 191.3
+L 212.9 191.3
+L 212.9 179.3
+L 216.8 179.3
+L 216.8 207.6
+L 212.9 207.6
+L 212.9 194.5
+L 198.4 194.5
+L 198.4 207.6
+L 194.6 207.6
+L 194.6 179.3
+' fill='#0000FF'/>
+<path class='atom-0' d='M 234.4 215.3
+L 236.7 215.3
+L 236.7 217.4
+L 234.4 217.4
+L 234.4 221.8
+L 231.9 221.8
+L 231.9 217.4
+L 222.3 217.4
+L 222.3 215.8
+L 230.5 203.1
+L 234.4 203.1
+L 234.4 215.3
+M 225.3 215.3
+L 231.9 215.3
+L 231.9 204.7
+L 225.3 215.3
+' fill='#0000FF'/>
+<path class='atom-0' d='M 223.3 184.4
+L 228.3 184.4
+L 228.3 179.1
+L 230.5 179.1
+L 230.5 184.4
+L 235.6 184.4
+L 235.6 186.3
+L 230.5 186.3
+L 230.5 191.6
+L 228.3 191.6
+L 228.3 186.3
+L 223.3 186.3
+L 223.3 184.4
+' fill='#0000FF'/>
+<path class='atom-1' d='M 389.4 194.4
+Q 389.4 187.4, 392.6 183.7
+Q 396.0 180.0, 402.2 180.0
+Q 408.1 180.0, 411.2 184.1
+L 408.6 186.2
+Q 406.3 183.2, 402.2 183.2
+Q 398.0 183.2, 395.7 186.1
+Q 393.4 189.0, 393.4 194.4
+Q 393.4 200.0, 395.8 202.9
+Q 398.1 205.8, 402.7 205.8
+Q 405.8 205.8, 409.4 203.9
+L 410.6 206.9
+Q 409.1 207.9, 406.8 208.4
+Q 404.6 209.0, 402.1 209.0
+Q 396.0 209.0, 392.6 205.2
+Q 389.4 201.5, 389.4 194.4
+' fill='#00CC00'/>
+<path class='atom-1' d='M 414.1 178.2
+L 417.8 178.2
+L 417.8 208.6
+L 414.1 208.6
+L 414.1 178.2
+' fill='#00CC00'/>
+<path class='atom-1' d='M 422.6 184.0
+L 432.3 184.0
+L 432.3 186.1
+L 422.6 186.1
+L 422.6 184.0
+' fill='#00CC00'/>
+<text x="20" y="10" font-family="Arial Narrow" font-size="12">CAS:12125-02-9  ---  MW: 53.4913</text><text x="20" y="25" font-family="Arial Narrow" font-size="8">SMILES: [NH4+].[Cl-]</text><text x="20" y="35" font-family="Arial Narrow" font-size="8">Formula: ClH4N</text><text x="20" y="370" font-family="Arial Narrow" font-size="12">ecoinvent: ammonium chloride</text><text x="20" y="385" font-family="Arial Narrow" font-size="12">IUPAC: azanium chloride</text></svg>
