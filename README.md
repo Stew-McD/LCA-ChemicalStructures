@@ -54,7 +54,7 @@ Brightway + Python + RDKit + a lightweight web interface
 
 ---
 
-## What’s could be next
+## What could be next
 - Add **interactive filtering/sorting** (by formula, similarity, etc.)  
 - Fix **unresolved structures** (~120 of ~770 remain)  
 - Strengthen **API lookups** and **toxicology links**  
